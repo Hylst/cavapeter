@@ -125,8 +125,8 @@ export default function App() {
       else if (s.status === 'levelcomplete') doNext();
       else if (s.status === 'gameover' || s.status === 'win') doRestart();
     };
-    const tm = (e: TouchEvent) => { e.preventDefault(); mouseXRef.current = toX(e.touches[0].clientX); };
-    const ts = (e: TouchEvent) => { e.preventDefault(); mc(); mouseXRef.current = toX(e.touches[0].clientX); };
+    const tm = (e: TouchEvent) => { mouseXRef.current = toX(e.touches[0].clientX); };
+    const ts = (e: TouchEvent) => { mc(); mouseXRef.current = toX(e.touches[0].clientX); };
     canvas.addEventListener('mousemove',  mm);
     canvas.addEventListener('mouseleave', ml);
     canvas.addEventListener('click',      mc);

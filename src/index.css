@@ -12,7 +12,7 @@ html,body,#root {
 }
 
 canvas {
-  touch-action:none;
+  touch-action:pinch-zoom;
   image-rendering:auto;
   display:block;
 }
