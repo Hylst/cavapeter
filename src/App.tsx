@@ -169,7 +169,7 @@ export default function App() {
 
   return (
     <div ref={containerRef}
-      className="flex min-h-screen min-h-dvh flex-col items-center justify-center bg-gray-950 px-2 py-2 sm:p-3 select-none overflow-hidden"
+      className="flex min-h-screen min-h-dvh flex-col items-center justify-start bg-gray-950 px-2 py-2 sm:justify-center sm:p-3 select-none overflow-hidden"
     >
       {/* ── title ── */}
       <h1 className="text-3xl sm:text-5xl font-black tracking-widest bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent mb-1">

@@ -3,6 +3,11 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/), versionnage
 [SemVer](https://semver.org/lang/fr/).
 
+## [1.1.1] 2026-08-02
+
+### Modifie
+- Sur mobile, la page s'aligne en haut pour garder le plateau visible, au lieu de laisser un grand vide au-dessus.
+
 ## [1.1.0] 2026-08-02
 
 ### Ajouté
